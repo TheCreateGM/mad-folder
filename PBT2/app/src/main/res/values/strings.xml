@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Expense Tracker</string>
+
+    <!-- Home Screen (activity_main.xml) -->
+    <string name="background_image_for_home_screen">Background image for home screen</string>
+    <string name="total_expenses_this_month">Total Expenses This Month</string>
+    <string name="add_new_expense">Add New Expense</string>
+    <string name="view_expense_reports">View Expense Reports</string>
+
+    <!-- Expense Entry Screen (activity_expense_entry.xml) -->
+    <string name="enter_new_expense">Enter New Expense</string>
+    <string name="expense_description_e_g_lunch">Expense Description (e.g., Lunch)</string>
+    <string name="amount">Amount</string>
+    <string name="category">Category</string>
+    <string name="save_expense">Save Expense</string>
+
+    <!-- Expense Report Screen (activity_expense_report.xml) -->
+    <string name="expense_history">Expense History</string>
+    <string name="date">Date</string>
+    <string name="description">Description</string>
+    <string name="summary_by_category">Summary By Category</string>
+    <string name="food">Food</string>
+    <string name="transport">Transport</string>
+</resources>

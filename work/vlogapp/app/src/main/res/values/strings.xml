@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">V-Log</string>
+    <string name="record_builtin">Record V-Log (Built-in Camera)</string>
+    <string name="record_custom">Record V-Log (Custom Camera)</string>
+    <string name="view_history">View V-Log History</string>
+    <string name="recording_started">Recording started...</string>
+    <string name="recording_stopped">Recording stopped.</string>
+    <string name="video_saved">Video saved successfully!</string>
+    <string name="error_camera">Camera not available</string>
+    <string name="error_permission">Camera permission required</string>
+    <string name="latest_vlog">Latest V-Log Preview:</string>
+    <string name="no_videos">No V-Logs recorded yet</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+    <string name="record">Record</string>
+    <string name="custom_camera_title">Custom Camera</string>
+    <string name="vlog_history_title">V-Log History</string>
+</resources>

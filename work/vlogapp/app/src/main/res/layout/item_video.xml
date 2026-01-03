@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Video Info Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <!-- Video Icon -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🎬"
+                android:textSize="24sp"
+                android:layout_marginEnd="12dp"
+                android:layout_gravity="center_vertical" />
+
+            <!-- Video Title and Date -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_video_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="V-Log Entry"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/black"
+                    android:maxLines="1"
+                    android:ellipsize="end" />
+
+                <TextView
+                    android:id="@+id/tv_video_date"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Jan 01, 2024 - 12:00"
+                    android:textSize="12sp"
+                    android:textColor="@android:color/darker_gray"
+                    android:layout_marginTop="2dp" />
+
+            </LinearLayout>
+
+            <!-- Duration -->
+            <TextView
+                android:id="@+id/tv_video_duration"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0:30"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/holo_blue_dark"
+                android:background="#20000000"
+                android:padding="4dp"
+                android:layout_gravity="center_vertical" />
+
+        </LinearLayout>
+
+        <!-- Video Details -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <!-- File Size -->
+            <TextView
+                android:id="@+id/tv_video_size"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="2.5 MB"
+                android:textSize="12sp"
+                android:textColor="@android:color/darker_gray"
+                android:drawableStart="@android:drawable/ic_menu_save"
+                android:drawablePadding="4dp"
+                android:gravity="center_vertical" />
+
+            <!-- Video Quality -->
+            <TextView
+                android:id="@+id/tv_video_quality"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="HD"
+                android:textSize="10sp"
+                android:textColor="@android:color/white"
+                android:background="@android:color/holo_green_dark"
+                android:padding="4dp"
+                android:layout_marginStart="8dp" />
+
+        </LinearLayout>
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+            <!-- Play Button -->
+            <Button
+                android:id="@+id/btn_play_video"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="▶ Play"
+                android:textSize="12sp"
+                android:background="@android:color/holo_green_light"
+                android:textColor="@android:color/white"
+                android:padding="8dp"
+                android:layout_marginEnd="8dp"
+                android:minWidth="60dp" />
+
+            <!-- Share Button -->
+            <Button
+                android:id="@+id/btn_share_video"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="📤"
+                android:textSize="12sp"
+                android:background="@android:color/holo_blue_bright"
+                android:textColor="@android:color/white"
+                android:padding="8dp"
+                android:layout_marginEnd="8dp"
+                android:minWidth="36dp" />
+
+            <!-- Delete Button -->
+            <Button
+                android:id="@+id/btn_delete_video"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="🗑"
+                android:textSize="12sp"
+                android:background="@android:color/holo_red_light"
+                android:textColor="@android:color/white"
+                android:padding="8dp"
+                android:minWidth="36dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        tools:context=".ExpenseReportActivity">
+
+        <!-- Section 1: TableLayout for Expense History -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/expense_history"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1"
+            android:background="#F1F1F1"
+            android:padding="1dp">
+
+            <!-- Table Header -->
+            <TableRow android:background="@color/purple_500">
+                <TextView android:text="@string/date" android:padding="8dp" android:textColor="@color/white" android:textStyle="bold"/>
+                <TextView android:text="@string/description" android:padding="8dp" android:textColor="@color/white" android:textStyle="bold"/>
+                <TextView android:text="@string/amount" android:padding="8dp" android:gravity="end" android:textColor="@color/white" android:textStyle="bold"/>
+            </TableRow>
+
+            <!-- Sample Data Row 1 -->
+            <TableRow android:background="@color/white">
+                <TextView android:text="Oct 25" android:padding="8dp"/>
+                <TextView android:text="Groceries from Market" android:padding="8dp"/>
+                <TextView android:text="$75.50" android:padding="8dp" android:gravity="end"/>
+            </TableRow>
+            <!-- Sample Data Row 2 -->
+            <TableRow android:background="#FAFAFA">
+                <TextView android:text="Oct 24" android:padding="8dp"/>
+                <TextView android:text="Gasoline" android:padding="8dp"/>
+                <TextView android:text="$42.00" android:padding="8dp" android:gravity="end"/>
+            </TableRow>
+            <!-- Add more rows as needed -->
+        </TableLayout>
+
+        <!-- Section 2: GridLayout for Category Summary -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/summary_by_category"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="2">
+
+            <!-- Category Item 1 -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="8dp">
+                <LinearLayout android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:text="@string/food" android:textStyle="bold"/>
+                    <TextView android:text="$250.75"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Category Item 2 -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="8dp">
+                <LinearLayout android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:text="@string/transport" android:textStyle="bold"/>
+                    <TextView android:text="$120.00"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Add more category items -->
+        </GridLayout>
+
+    </LinearLayout>
+</ScrollView>

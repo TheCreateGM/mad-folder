@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- Layer 1: The Background Image -->
+    <!-- This ImageView is drawn first and fills the entire screen. -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/background_home"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/background_image_for_home_screen" />
+
+    <!-- Layer 2: The Content Overlay -->
+    <!-- This RelativeLayout is drawn on top of the ImageView. -->
+    <!-- Padding is added so content isn't stuck to the screen edges. -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp">
+
+        <!-- Expense Summary Card -->
+        <!-- This LinearLayout groups the text views and is centered in the parent RelativeLayout. -->
+        <LinearLayout
+            android:id="@+id/summaryCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:background="@drawable/card_background"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/total_expenses_this_month"
+                android:textColor="@color/black"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="$1,234.56"
+                android:textColor="@color/purple_500"
+                android:textSize="48sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Navigation Buttons -->
+        <!-- This LinearLayout groups the buttons and is aligned to the bottom of the parent RelativeLayout. -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/btnAddExpense"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="@string/add_new_expense"
+                android:padding="12dp"/>
+
+            <Button
+                android:id="@+id/btnViewReports"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/view_expense_reports"
+                android:padding="12dp"/>
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

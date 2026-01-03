@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <!-- Camera Preview Surface -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/preview_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Top Control Bar -->
+    <LinearLayout
+        android:id="@+id/top_controls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:orientation="horizontal"
+        android:background="@drawable/gradient_overlay"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btn_close_camera"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✕"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/circle_button"
+            android:minWidth="48dp"
+            android:minHeight="48dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Custom V-Log Camera"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_gravity="center_vertical" />
+
+        <Button
+            android:id="@+id/btn_switch_camera"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔄"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/circle_button"
+            android:minWidth="48dp"
+            android:minHeight="48dp" />
+
+    </LinearLayout>
+
+    <!-- Recording Status Indicator -->
+    <TextView
+        android:id="@+id/tv_recording_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/top_controls"
+        android:layout_marginTop="16dp"
+        android:text="● REC"
+        android:textColor="#FF0000"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="@drawable/recording_indicator_bg"
+        android:padding="8dp"
+        android:visibility="gone" />
+
+    <!-- Timer Display -->
+    <TextView
+        android:id="@+id/tv_timer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/tv_recording_status"
+        android:layout_marginTop="8dp"
+        android:text="00:00"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@drawable/timer_bg"
+        android:padding="8dp"
+        android:visibility="gone" />
+
+    <!-- Bottom Control Bar -->
+    <LinearLayout
+        android:id="@+id/bottom_controls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical"
+        android:background="@drawable/gradient_overlay_bottom"
+        android:padding="24dp">
+
+        <!-- Quality Settings -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Quality:"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:layout_marginEnd="8dp" />
+
+            <Spinner
+                android:id="@+id/spinner_quality"
+                android:layout_width="120dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/spinner_bg" />
+
+        </LinearLayout>
+
+        <!-- Control Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <!-- Gallery Button -->
+            <Button
+                android:id="@+id/btn_gallery"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:text="📁"
+                android:textSize="20sp"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/circle_button"
+                android:layout_marginEnd="32dp" />
+
+            <!-- Record Button -->
+            <Button
+                android:id="@+id/btn_record"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:text="⏺️"
+                android:textSize="32sp"
+                android:background="@drawable/record_button"
+                android:layout_marginHorizontal="16dp" />
+
+            <!-- Settings Button -->
+            <Button
+                android:id="@+id/btn_settings"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:text="⚙️"
+                android:textSize="20sp"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/circle_button"
+                android:layout_marginStart="32dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

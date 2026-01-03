@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Information -->
+    <string name="app_name">V-Log Video Diary</string>
+    <string name="app_description">Personal video diary application with advanced multimedia features</string>
+    
+    <!-- Case Study Information -->
+    <string name="case_study_title">Mobile Application Development Case Study</string>
+    <string name="case_study_focus">Display Multimedia Component (3.4.1 &amp; 3.4.2)</string>
+    
+    <!-- Main Activity -->
+    <string name="main_title">V-Log Video Diary</string>
+    <string name="record_builtin">📹 Record (Built-in Camera)</string>
+    <string name="record_custom">🎥 Record (Custom Camera)</string>
+    <string name="view_all_videos">📱 View All V-Logs</string>
+    <string name="play_latest">▶️ Play Latest</string>
+    <string name="status_ready">Ready to record your first V-Log!</string>
+    <string name="status_recording_builtin">Opening built-in camera...</string>
+    <string name="status_recording_custom">Opening custom camera...</string>
+    <string name="status_video_recorded">Video recorded successfully!</string>
+    <string name="status_recording_cancelled">Recording cancelled</string>
+    <string name="status_playing_latest">Playing latest V-Log</string>
+    <string name="status_no_videos">No V-Logs recorded yet</string>
+    
+    <!-- Custom Camera Activity -->
+    <string name="custom_camera_title">Custom V-Log Camera</string>
+    <string name="recording_indicator">● REC</string>
+    <string name="timer_default">00:00</string>
+    <string name="quality_label">Quality:</string>
+    <string name="quality_hd">HD (720p)</string>
+    <string name="quality_fullhd">Full HD (1080p)</string>
+    <string name="quality_4k">4K (2160p)</string>
+    <string name="camera_not_ready">Camera not ready</string>
+    <string name="recording_success">V-Log recorded successfully!</string>
+    <string name="recording_failed">Recording failed: %s</string>
+    <string name="stop_recording_first">Stop recording first</string>
+    <string name="gallery_coming_soon">Gallery feature - Coming soon!</string>
+    <string name="settings_coming_soon">Camera settings - Coming soon!</string>
+    
+    <!-- Video List Activity -->
+    <string name="video_list_title">My V-Logs</string>
+    <string name="search_hint">Search V-Logs...</string>
+    <string name="total_vlogs">Total V-Logs</string>
+    <string name="total_duration">Total Duration</string>
+    <string name="storage_used">Storage Used</string>
+    <string name="no_vlogs_title">No V-Logs Yet</string>
+    <string name="no_vlogs_message">Start recording your first video diary!</string>
+    <string name="advanced_filters">Advanced filters coming soon!</string>
+    
+    <!-- Video Operations -->
+    <string name="video_options_play">Play</string>
+    <string name="video_options_share">Share</string>
+    <string name="video_options_delete">Delete</string>
+    <string name="video_options_info">Video Info</string>
+    <string name="video_options_cancel">Cancel</string>
+    
+    <string name="share_vlog_subject">My V-Log: %s</string>
+    <string name="share_vlog_chooser">Share V-Log</string>
+    
+    <string name="delete_confirmation_title">Delete V-Log</string>
+    <string name="delete_confirmation_message">Are you sure you want to delete this V-Log?\n\n%s</string>
+    <string name="delete_success">V-Log deleted successfully</string>
+    <string name="delete_failed">Failed to delete V-Log</string>
+    
+    <string name="video_info_title">V-Log Information</string>
+    <string name="technical_details">Technical Details:</string>
+    
+    <!-- Error Messages -->
+    <string name="error_no_camera">No camera app available</string>
+    <string name="error_camera_start">Error starting camera: %s</string>
+    <string name="error_video_play">Error playing video: %s</string>
+    <string name="error_video_share">Error sharing video: %s</string>
+    <string name="error_no_video_player">No video player found</string>
+    <string name="error_no_videos_found">No videos found</string>
+    <string name="error_saving_video">Error saving video</string>
+    <string name="error_camera_failed">Failed to start camera</string>
+    <string name="error_camera_bind">Failed to bind camera</string>
+    
+    <!-- Permissions -->
+    <string name="permission_camera_required">Camera and storage permissions are required</string>
+    <string name="permission_not_granted">Permissions not granted by the user.</string>
+    
+    <!-- Case Study Educational Content -->
+    <string name="codec_info_container">Container: %s</string>
+    <string name="codec_info_video">Video Codec: %s</string>
+    <string name="codec_info_audio">Audio Codec: %s</string>
+    <string name="codec_info_duration">Duration: %s ms</string>
+    <string name="codec_info_resolution">Resolution: %s</string>
+    <string name="codec_info_bitrate">Bitrate: %s bps</string>
+    
+    <!-- Content Descriptions for Accessibility -->
+    <string name="content_desc_video_thumbnail">Video thumbnail</string>
+    <string name="content_desc_play_button">Play button</string>
+    <string name="content_desc_video_info">Video info</string>
+    <string name="content_desc_close_camera">Close camera</string>
+    <string name="content_desc_switch_camera">Switch camera</string>
+    <string name="content_desc_record_button">Record button</string>
+    <string name="content_desc_gallery_button">Gallery button</string>
+    <string name="content_desc_settings_button">Settings button</string>
+    
+    <!-- Statistics Formatting -->
+    <string name="stats_minutes">%dm</string>
+    <string name="stats_hours_minutes">%dh %dm</string>
+    <string name="stats_video_count">%d V-Log%s recorded</string>
+    
+</resources>

@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Expense Manager</string>
+    <string name="home_title">Expense Summary</string>
+    <string name="total_expenses">Total Expenses</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="view_report">View Report</string>
+    <string name="expense_entry">Expense Entry</string>
+    <string name="expense_amount">Amount</string>
+    <string name="expense_category">Category</string>
+    <string name="expense_description">Description</string>
+    <string name="expense_date">Date</string>
+    <string name="save_expense">Save Expense</string>
+    <string name="expense_report">Expense Report</string>
+    <string name="filter_by_date">Filter by Date</string>
+    <string name="filter_by_category">Filter by Category</string>
+    <string name="category_food">Food</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_entertainment">Entertainment</string>
+    <string name="category_utilities">Utilities</string>
+    <string name="category_other">Other</string>
+</resources>
